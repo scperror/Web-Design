@@ -175,6 +175,13 @@ footer .value a{text-decoration:underline;text-underline-offset:5px}
 .weather-preview-icon{font-size:2.85rem;line-height:1}
 .weather-preview-arrow{color:#bdeafa;font-size:1.2rem;font-weight:800}
 @media(max-width:760px){.weather-preview-wrap{width:min(100% - 24px,1180px)}.weather-preview{width:100%;padding:20px;border-radius:22px}}
+
+.weather-preview-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.weather-preview-wrap .weather-preview{width:100%}
+.timer-title{font-size:clamp(1.55rem,3vw,2rem);font-weight:800;line-height:1.35;margin:6px 0}
+.timer-face{color:#bdeafa;font-weight:800;white-space:nowrap;font-size:clamp(1rem,1.8vw,1.35rem)}
+@media(max-width:850px){.weather-preview-wrap{grid-template-columns:1fr;gap:14px}}
+@media(max-width:365px){.timer-face{display:none}}
 </style>
 </head>
 <body>
@@ -221,6 +228,15 @@ footer .value a{text-decoration:underline;text-underline-offset:5px}
     <div class="weather-preview-right" aria-hidden="true">
       <span class="weather-preview-icon" id="weather-preview-icon">⛅</span>
     </div>
+  </a>
+  <a class="weather-preview" href="https://scperror.github.io/Web-Design/timer.html">
+    <div class="weather-preview-main">
+      <div class="weather-preview-label">實用工具 · 簡報計時器</div>
+      <div class="timer-title">來不及講了！</div>
+      <div class="weather-preview-rain">自動分配各段時間，超時或提早講完都能即時調整。</div>
+      <div class="weather-preview-detail">開啟計時器 →</div>
+    </div>
+    <span class="timer-face" aria-hidden="true">(；ﾟДﾟ)</span>
   </a>
 </div>
 
